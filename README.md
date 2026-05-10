@@ -31,6 +31,14 @@ It allows for creation of comments, viewing of all comments, viewing of all tick
 
 Before you run the program it is important to provide a huggingface API token to 'huggingface.api.token' in src/main/resources/application.properties (you can get it from https://huggingface.co/settings/tokens). It should look something like: "huggingface.api.token=hf_XXXXXXXXXXXXXXX"
 
+### Detailed steps for API token set up
+Configure Hugging Face API Token:
+*Log in to Hugging Face
+*Go to Settings → Access Tokens
+*Create a new token (read access)
+*Open src/main/resources/application.properties
+*After "huggingface.api.token=" insert your API token
+
 ## Run the backend
 
 In project root on Windows powershell terminal
