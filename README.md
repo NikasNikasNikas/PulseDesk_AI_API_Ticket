@@ -33,11 +33,12 @@ Before you run the program it is important to provide a huggingface API token to
 
 ### Detailed steps for API token set up
 Configure Hugging Face API Token:
-*Log in to Hugging Face
-*Go to Settings → Access Tokens
-*Create a new token (read access)
-*Open src/main/resources/application.properties
-*After "huggingface.api.token=" insert your API token
+
+1. Log in to Hugging Face
+1. Go to Settings → Access Tokens
+1.Create a new token (read access)
+1. Open src/main/resources/application.properties
+1. After "huggingface.api.token=" insert your API token
 
 ## Run the backend
 
