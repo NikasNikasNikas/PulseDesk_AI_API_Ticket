@@ -57,4 +57,4 @@ Go to 'http://localhost:8080/h2-console' link in browser and to connect to it ha
 - User Name: sa
 - Password: 
 
-Password field should remain empty. Then you can press 'connect' button to connect to it.
+Password field should remain empty. Then you can press 'connect' button to connect to it. Make sure that the backend is running when you are doing this.
